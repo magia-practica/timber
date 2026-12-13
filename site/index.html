@@ -17,7 +17,7 @@
    COLOUR pale birch ground, bark ink, forest-green accent; night #0f1410
    TYPE Fraunces for titles, Inter for text, JetBrains Mono for commands
    LAYOUT pitch and buttons left, the menu bar demo right; phone stacks them */
-:root{color-scheme:light dark;--bg:light-dark(#f8f6f0,#0f1410);--ink:light-dark(#1d1a15,#e9ece4);--soft:light-dark(#5f5a50,#a3ab9c);--acc:light-dark(#2f6b3c,#7fcf8e);--acc-ink:light-dark(#ffffff,#0c1a0f);--surf:light-dark(#efece2,#18201a);--line:light-dark(#dad5c7,#2f3a31);--paper:light-dark(#ffffff,#141b15);--bar:light-dark(rgba(246,244,238,.92),rgba(30,34,31,.92));--bar-ink:light-dark(#262320,#e6e8e2);--tint:#3f9a57}
+:root{color-scheme:light dark;--bg:light-dark(#f8f6f0,#0f1410);--ink:light-dark(#1d1a15,#e9ece4);--soft:light-dark(#5f5a50,#a3ab9c);--acc:light-dark(#2f6b3c,#7fcf8e);--acc-ink:light-dark(#ffffff,#0c1a0f);--surf:light-dark(#efece2,#18201a);--line:light-dark(#dad5c7,#2f3a31);--paper:light-dark(#ffffff,#141b15);--bar:light-dark(rgba(246,244,238,.92),rgba(30,34,31,.92));--bar-ink:light-dark(#262320,#e6e8e2);--tint:#3b74c4}
 :root[data-theme="light"]{color-scheme:light}
 :root[data-theme="dark"]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -64,8 +64,8 @@ nav.scroll a{flex:none;text-decoration:none;border-bottom:1px solid var(--line);
 .pop .field kbd{font:600 11px Inter,system-ui,sans-serif;color:var(--soft)}
 .pop .sw{display:flex;gap:7px;margin-top:11px}
 .pop .sw i{width:16px;height:16px;border-radius:50%;display:block}
-.pop .sw i:nth-child(1){background:#3f9a57;box-shadow:0 0 0 2px var(--paper),0 0 0 3.5px #3f9a57}
-.pop .sw i:nth-child(2){background:#d9822b}.pop .sw i:nth-child(3){background:#c0453a}.pop .sw i:nth-child(4){background:#3b74c4}.pop .sw i:nth-child(5){background:#8a5cc2}
+.pop .sw i:nth-child(1){background:#3f9a57}
+.pop .sw i:nth-child(2){background:#d9822b}.pop .sw i:nth-child(3){background:#c0453a}.pop .sw i:nth-child(4){background:#3b74c4;box-shadow:0 0 0 2px var(--paper),0 0 0 3.5px #3b74c4}.pop .sw i:nth-child(5){background:#8a5cc2}
 .note{position:absolute;right:12px;bottom:56px;width:min(270px,78%);background:var(--paper);border-radius:12px;padding:11px 13px;box-shadow:0 18px 40px -18px rgba(0,0,0,.5),0 0 0 1px var(--line);font-size:13px;display:flex;gap:10px;align-items:flex-start;opacity:0;animation:note 9s ease-in-out infinite}
 .note .ic{flex:none;width:26px;height:26px;border-radius:7px;background:var(--acc);display:grid;place-items:center;color:var(--acc-ink)}
 .note .ic svg{width:15px;height:15px}
@@ -125,7 +125,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
         <a href="#how">How it works</a><a href="#install">Install</a><a href="#price">Price</a><a href="#privacy">Privacy</a><a href="#questions">Questions</a>
       </nav>
     </div>
-    <figure class="stage" aria-label="Animation: a timer is started from the menu bar, a green band across the menu bar shrinks from right to left, and a notification says the timer is complete.">
+    <figure class="stage" aria-label="Animation: a timer is started from the menu bar, a blue band across the menu bar shrinks from right to left, and a notification says the timer is complete.">
       <div class="mb" aria-hidden="true">
         <div class="tint"></div>
         <span class="apple">●</span><span class="bold">Notes</span>
